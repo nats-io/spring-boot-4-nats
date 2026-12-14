@@ -67,7 +67,7 @@ jobs:
 
       - name: "🔍 Read Java Info"
         id: java_info
-        uses: YunaBraska/java-info-action@7a178ff2b0222107efbaab0c457c2ff09a84a801 # 3.0.14
+        uses: YunaBraska/java-info-action@edd468c7de6a4899aba16783c6dea2c9ebf7d194 # 3.0.15
 
       - name: "🧮 Resolve Version [${{ inputs.release_mode }}]"
         id: resolve_version
@@ -103,7 +103,7 @@ jobs:
           printf 'resolved_version=%s\n' "${resolved_version}" >> "${GITHUB_OUTPUT}"
 
       - name: "☕ Setup Java [${{ steps.java_info.outputs.java_version }}]"
-        uses: actions/setup-java@b843ebf9b913146b38da2eaa7aeddf76074ae1ad # v5
+        uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v5
         with:
           distribution: temurin
           java-version: ${{ steps.java_info.outputs.java_version }}
